@@ -1,0 +1,45 @@
+# Copy this file to config.yaml (git-ignored) or to your private folder, then edit it.
+# Relative paths are resolved from the folder that contains the config file.
+
+llm:
+  provider: mock            # anthropic | openai | deepseek | gemini | mock (offline, for testing)
+  model: ""                 # e.g. claude-sonnet-5-5; for DeepSeek use a model ID from its /models list; check your provider's model list
+  max_tokens: 16000
+  temperature: 0            # set to null if your model does not accept a temperature
+  max_retries: 3
+
+classification:
+  prompt_path: prompts/classification_prompt.md
+  tag_dictionary_path: config/tag_dictionary.example.txt
+  active_projects:          # projects you are working on right now
+    - Job Search 2026
+    - Chat Knowledge Base
+  confidence_threshold: 0.6
+  max_chars_per_batch: 120000
+
+paths:
+  vault_dir: output/vault   # point this at a folder inside your Obsidian vault
+  state_file: output/state.json
+  reports_dir: output/reports
+
+writer:
+  include_source: true      # copy the original turns into each note
+
+# Models to compare with compare.py. Every model gets the same conversations,
+# prompt and settings; the first one is the reference for agreement scores.
+# Prices (USD per 1M tokens) are optional and only used for cost estimates;
+# copy them from each provider's pricing page.
+compare:
+  - name: claude
+    provider: anthropic
+    model: claude-sonnet-5-5
+    # price_input_per_m: 
+    # price_output_per_m: 
+  - name: deepseek
+    provider: deepseek
+    model: ""               # an ID from https://api.deepseek.com/models
+  - name: ollama-local
+    provider: ollama
+    model: ""               # a model you have pulled, e.g. from `ollama list`
+    num_ctx: 32768          # keep at 16k+; the prompt alone is several thousand tokens
+    timeout: 900

@@ -1,0 +1,17 @@
+# Conda / mamba environment (alternative to venv + requirements.txt)
+#   mamba env create -f environment.yml
+#   mamba activate ckb
+name: ckb
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pyyaml>=6.0
+  - pydantic>=2.0
+  - python-dotenv>=1.0
+  - pytest>=8.0
+  - pip
+  - pip:
+      - anthropic>=0.40   # llm.provider: anthropic
+      - openai>=1.50      # llm.provider: openai or deepseek
+      # - google-genai>=1.0  # llm.provider: gemini

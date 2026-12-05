@@ -1,0 +1,44 @@
+# Tag dictionary: one line per tag, in the form  canonical tag | synonyms (comma-separated)
+# Rule: general concepts in lower case; proper nouns keep their original form.
+
+# AI & Tools
+LLM | large language model, language model
+prompting | prompt, prompt engineering, prompt design
+agent | AI agent, agentic workflow
+knowledge management | PKM, personal knowledge management, second brain
+Obsidian | Obsidian vault
+embedding | embeddings, vector embedding
+clustering | cluster analysis, topic modelling, topic modeling
+
+# Data & Analytics
+Power BI | PBI, PowerBI
+DAX | DAX measure
+SQL | T-SQL, structured query language
+Python | py
+pandas | pd, dataframe
+Azure | Microsoft Azure
+Fabric | Microsoft Fabric
+Tableau | Tableau Public
+data modelling | data modeling, star schema, dimensional model
+dashboard | report, BI report
+
+# Career
+job search | job hunting, job hunt, job applications
+cover letter | CL, covering letter, motivation letter
+CV | resume, résumé
+interview | interviewing, interview prep
+STAR | STAR method, STAR story
+portfolio | portfolio project
+job description | JD, job spec, job advert
+NHS | National Health Service
+civil service | government jobs, public sector jobs
+
+# Society & World
+electricity prices | power prices, energy bills, electricity bills
+nuclear power | nuclear, nuclear energy, atomic energy
+wind power | offshore wind, onshore wind, wind energy
+water industry | water bills, water companies
+energy policy | net zero, clean power
+
+# Personal Life
+UK life | living in the UK

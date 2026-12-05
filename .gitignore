@@ -1,0 +1,26 @@
+# Secrets and personal settings
+.env
+*.key
+config.yaml
+
+# Personal data: never commit your conversations or notes
+exports/
+output/
+vault/
+state.json
+config/tag_dictionary.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Editors and OS
+.vscode/
+.idea/
+.cursor/
+.DS_Store
+Thumbs.db

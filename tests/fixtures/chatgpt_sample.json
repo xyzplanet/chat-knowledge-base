@@ -1,0 +1,24 @@
+[
+  {
+    "id": "g-001",
+    "title": "Portfolio ideas",
+    "create_time": 1764244620.0,
+    "update_time": 1764248220.0,
+    "current_node": "n5",
+    "mapping": {
+      "root": {"id": "root", "message": null, "parent": null, "children": ["n0"]},
+      "n0": {"id": "n0", "parent": "root", "children": ["n1"],
+             "message": {"author": {"role": "system"}, "content": {"content_type": "text", "parts": [""]}}},
+      "n1": {"id": "n1", "parent": "n0", "children": ["n2"],
+             "message": {"author": {"role": "user"}, "content": {"content_type": "text", "parts": ["Give me data analyst portfolio ideas"]}}},
+      "n2": {"id": "n2", "parent": "n1", "children": ["n3", "n4"],
+             "message": {"author": {"role": "assistant"}, "content": {"content_type": "text", "parts": ["Try an NHS waiting list dashboard."]}}},
+      "n3": {"id": "n3", "parent": "n2", "children": [],
+             "message": {"author": {"role": "user"}, "content": {"content_type": "text", "parts": ["(abandoned branch) what about retail?"]}}},
+      "n4": {"id": "n4", "parent": "n2", "children": ["n5"],
+             "message": {"author": {"role": "user"}, "content": {"content_type": "text", "parts": ["Which tools should it use?"]}}},
+      "n5": {"id": "n5", "parent": "n4", "children": [],
+             "message": {"author": {"role": "assistant"}, "content": {"content_type": "text", "parts": ["SQL, Azure and Power BI."]}}}
+    }
+  }
+]
